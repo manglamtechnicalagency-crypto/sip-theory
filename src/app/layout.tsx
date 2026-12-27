@@ -27,10 +27,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/og-image.jpg",
+        url: "/images/og-card.jpg",
         width: 1200,
         height: 630,
-        type: "image/jpeg",
         alt: "Sip Theory — Chocolate Mocha and handcrafted café menu preview",
       },
     ],
@@ -41,7 +40,7 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: "/images/og-image.jpg",
+        url: "/images/og-card.jpg",
         alt: "Sip Theory — Chocolate Mocha and handcrafted café menu preview",
       },
     ],
