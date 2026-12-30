@@ -6,10 +6,12 @@ const SITE_TITLE = "Sip Theory — Signature Drinks & Bakery Café";
 const SITE_DESCRIPTION =
   "Explore 10 handcrafted creations at Sip Theory — Chocolate Mocha, Strawberry Crush, Mango Magic, Caramel Cloud, Belgian Waffle and Truffle Pastry.";
 
+// react-doctor-disable-next-line react/only-export-components -- Next.js requires viewport export from layout.tsx
 export const viewport: Viewport = {
   themeColor: "#301810",
 };
 
+// react-doctor-disable-next-line react/only-export-components -- Next.js requires metadata export from layout.tsx
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,

@@ -46,7 +46,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
         {/* Floating Ingredients */}
         {flavor.ingredients.map((image, index) => (
           <img
-            key={index}
+            key={image}
             src={image}
             alt=""
             loading="lazy"
